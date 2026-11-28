@@ -41,7 +41,7 @@ export default function Navbar({ dark, toggle }) {
           <span className="flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-[#FF7A00] ring-4 ring-[#FF7A00]/30 shadow-lg shadow-[#FF7A00]/40 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
             <img 
               src="public\icons\icon-192.png" 
-              alt="RI Billing Pro Logo" 
+              alt="" 
               className="h-6 w-6 sm:h-7 sm:w-7 object-contain rounded-xl" 
             />
           </span>
