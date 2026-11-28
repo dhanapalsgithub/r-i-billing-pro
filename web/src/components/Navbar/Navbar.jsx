@@ -42,7 +42,7 @@ export default function Navbar({ dark, toggle }) {
             <img 
               src="public\icons\icon-192.png" 
               alt="" 
-              className="h-6 w-6 sm:h-7 sm:w-7 object-contain rounded-xl" 
+              className="h-3 w-3 sm:h-7" 
             />
           </span>
           <span className="inline text-lg sm:text-xl font-black tracking-tight text-gradient">
