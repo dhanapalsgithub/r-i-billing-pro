@@ -641,6 +641,7 @@ export function Footer() {
       <div className="text-center text-sm opacity-60 mt-6 space-y-1">
         <p>© {year} Dhanapal · RI Billing Pro. All rights reserved.</p>
         <p className="text-xs tracking-wide">MSME / Udyam Reg No: UDYAM-TN-27-0144759 (Micro - Services)</p>
+         <p className="text-xs tracking-wide">D-U-N-S® No: 312465220</p>
       </div>
     </footer>
   );
