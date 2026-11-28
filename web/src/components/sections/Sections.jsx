@@ -608,9 +608,9 @@ export function Footer() {
       <div className="max-w-[72rem] mx-auto glass rounded-[30px] p-10 grid sm:grid-cols-3 gap-8">
         <div>
           <div className="flex items-center gap-2 font-extrabold text-lg mb-3">
-            <span className="flex items-center justify-center w-11 h-11 rounded-full bg-[#FF7A00] ring-2 ring-[#FF7A00]/40 shadow-lg shadow-[#FF7A00]/30 flex-shrink-0">
+            {/* <span className="flex items-center justify-center w-11 h-11 rounded-full bg-[#FF7A00] ring-2 ring-[#FF7A00]/40 shadow-lg shadow-[#FF7A00]/30 flex-shrink-0">
               <img src="https://horizons-cdn.hostinger.com/ccf663bc-1d78-4200-99ec-25ed813be7f4/e55d06f5401623adf9066a90183c2b12.png" alt="RI Billing Pro" className="h-8 w-8 object-contain rounded-full" />
-            </span>
+            </span> */}
             RI Billing Pro
           </div>
           <p className="text-sm opacity-70 max-w-xs">{profile.tagline} — premium business software and modern web experiences.</p>
