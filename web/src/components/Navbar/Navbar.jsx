@@ -40,7 +40,7 @@ export default function Navbar({ dark, toggle }) {
         <a href="#home" className="flex items-center gap-3 font-extrabold text-xl tracking-tight group">
           <span className="flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-[#FF7A00] ring-4 ring-[#FF7A00]/30 shadow-lg shadow-[#FF7A00]/40 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
             <img 
-              src="https://horizons-cdn.hostinger.com/ccf663bc-1d78-4200-99ec-25ed813be7f4/e55d06f5401623adf9066a90183c2b12.png" 
+              src="\icon-512.png" 
               alt="RI Billing Pro Logo" 
               className="h-6 w-6 sm:h-7 sm:w-7 object-contain rounded-xl" 
             />
