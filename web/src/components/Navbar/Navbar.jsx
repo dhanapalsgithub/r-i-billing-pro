@@ -38,13 +38,13 @@ export default function Navbar({ dark, toggle }) {
       >
         {/* Prominent & Clear Logo Section */}
         <a href="#home" className="flex items-center gap-3 font-extrabold text-xl tracking-tight group">
-          <span className="flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-[#FF7A00] ring-4 ring-[#FF7A00]/30 shadow-lg shadow-[#FF7A00]/40 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+          {/* <span className="flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-[#FF7A00] ring-4 ring-[#FF7A00]/30 shadow-lg shadow-[#FF7A00]/40 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
             <img 
               src="public\icons\icon-192.png" 
               alt="" 
               className="h-3 w-3 sm:h-7" 
             />
-          </span>
+          </span> */}
           <span className="inline text-lg sm:text-xl font-black tracking-tight text-gradient">
             RI Billing Pro
           </span>
