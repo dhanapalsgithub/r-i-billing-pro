@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { 
-  Phone, Mail, MessageCircle, MapPin, Quote, Github, Linkedin, Globe, Boxes, 
-  ReceiptText, ScanLine, UserRound, Rocket, LayoutDashboard, Code2, Sparkles, 
-  MapPin as MapPinIcon, Megaphone, TrendingUp, Store, Monitor, 
+import {
+  Phone, Mail, MessageCircle, MapPin, Quote, Github, Linkedin, Globe, Boxes,
+  ReceiptText, ScanLine, UserRound, Rocket, LayoutDashboard, Code2, Sparkles,
+  MapPin as MapPinIcon, Megaphone, TrendingUp, Store, Monitor,
   Search, MessageSquareText, ShieldAlert, CalendarDays, HelpCircle, Eye, Share2, Bot, Smartphone, Tv, Video,
   Check, Tag, ShieldCheck
 } from 'lucide-react';
@@ -11,8 +11,8 @@ import { Section, Counter, CircularProgress } from '../common/effects';
 import { about, skills, services, timeline, achievements, testimonials, profile, addOnsData } from '../../data/data';
 import { billingPackages, websitePackages, digitalMarketingPackages, addOnsList } from '../../data/pricingData';
 
-const ICON_MAP = { 
-  Globe, Boxes, ReceiptText, ScanLine, UserRound, Rocket, LayoutDashboard, 
+const ICON_MAP = {
+  Globe, Boxes, ReceiptText, ScanLine, UserRound, Rocket, LayoutDashboard,
   Code2, MapPin: MapPinIcon, Megaphone, TrendingUp, Store, Monitor, Sparkles,
   Search, MessageSquareText, ShieldAlert, CalendarDays, HelpCircle, Eye, Share2, Bot, Smartphone, Tv, Video
 };
@@ -91,10 +91,11 @@ export function WhyChooseUs() {
           </motion.div>
         ))}
       </div>
-      
+
       <motion.div {...fadeUp} transition={{ duration: 0.5, delay: 0.35 }} className="glass-strong rounded-[25px] p-6 text-center max-w-xl mx-auto">
         <p className="text-xs font-semibold uppercase tracking-widest opacity-60 mb-1">Registered Enterprise</p>
-        <p className="text-sm font-bold tracking-wide">MSME / Udyam Reg No: UDYAM-TN-27-0144759 (Micro - Services)</p>
+        <p className="text-sm font-bold tracking-wide mb-1">MSME / Udyam Reg No: UDYAM-TN-27-0144759 (Micro - Services)</p>
+        <p className="text-xs font-medium tracking-wide opacity-80">D-U-N-S® No: 312465220</p>
       </motion.div>
     </Section>
   );
@@ -105,31 +106,29 @@ export function AddOns() {
   const currentServices = activeTab === 'gmb' ? addOnsData.gmbAndSmo : addOnsData.videoServices;
 
   return (
-    <Section 
-      id="add-ons" 
-      eyebrow="Add-On Services" 
-      title="Scale your local reach & video presence" 
+    <Section
+      id="add-ons"
+      eyebrow="Add-On Services"
+      title="Scale your local reach & video presence"
       subtitle="Specialized digital marketing, profile optimization, and modern video production add-ons."
     >
       <div className="flex justify-center mb-10">
         <div className="glass p-1.5 rounded-full flex gap-2 border border-white/10">
           <button
             onClick={() => setActiveTab('gmb')}
-            className={`px-6 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 flex items-center gap-2 ${
-              activeTab === 'gmb'
+            className={`px-6 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 flex items-center gap-2 ${activeTab === 'gmb'
                 ? 'bg-gradient-to-r from-[#FF7A00] to-[#133A63] text-white shadow-lg shadow-orange-500/20'
                 : 'opacity-70 hover:opacity-100'
-            }`}
+              }`}
           >
             <MapPin size={16} /> GMB & Social Optimization
           </button>
           <button
             onClick={() => setActiveTab('video')}
-            className={`px-6 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 flex items-center gap-2 ${
-              activeTab === 'video'
+            className={`px-6 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 flex items-center gap-2 ${activeTab === 'video'
                 ? 'bg-gradient-to-r from-[#FF7A00] to-[#133A63] text-white shadow-lg shadow-orange-500/20'
                 : 'opacity-70 hover:opacity-100'
-            }`}
+              }`}
           >
             <Video size={16} /> AI & Video Production
           </button>
@@ -137,7 +136,7 @@ export function AddOns() {
       </div>
 
       <AnimatePresence mode="wait">
-        <motion.div 
+        <motion.div
           key={activeTab}
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -178,10 +177,10 @@ export function Pricing() {
   const [activeTab, setActiveTab] = useState('billing');
 
   return (
-    <Section 
-      id="pricing" 
-      eyebrow="Investment Plans" 
-      title="Transparent Pricing for RI Billing Pro & Digital Growth" 
+    <Section
+      id="pricing"
+      eyebrow="Investment Plans"
+      title="Transparent Pricing for RI Billing Pro & Digital Growth"
       subtitle="Explore our flexible packages. All service amounts are negotiable, with solutions starting from ₹10,000."
     >
       {/* Switcher Tabs */}
@@ -189,41 +188,37 @@ export function Pricing() {
         <div className="glass p-1.5 rounded-full flex flex-wrap justify-center gap-2 border border-white/10">
           <button
             onClick={() => setActiveTab('billing')}
-            className={`px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${
-              activeTab === 'billing'
+            className={`px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${activeTab === 'billing'
                 ? 'bg-[#FF7A00] text-white shadow-lg shadow-orange-500/25'
                 : 'opacity-70 hover:opacity-100'
-            }`}
+              }`}
           >
             RI Billing Pro
           </button>
           <button
             onClick={() => setActiveTab('websites')}
-            className={`px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${
-              activeTab === 'websites'
+            className={`px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${activeTab === 'websites'
                 ? 'bg-[#FF7A00] text-white shadow-lg shadow-orange-500/25'
                 : 'opacity-70 hover:opacity-100'
-            }`}
+              }`}
           >
             Website Packages
           </button>
           <button
             onClick={() => setActiveTab('marketing')}
-            className={`px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${
-              activeTab === 'marketing'
+            className={`px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${activeTab === 'marketing'
                 ? 'bg-[#FF7A00] text-white shadow-lg shadow-orange-500/25'
                 : 'opacity-70 hover:opacity-100'
-            }`}
+              }`}
           >
             Digital Marketing (DMS)
           </button>
           <button
             onClick={() => setActiveTab('addons')}
-            className={`px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${
-              activeTab === 'addons'
+            className={`px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${activeTab === 'addons'
                 ? 'bg-[#FF7A00] text-white shadow-lg shadow-orange-500/25'
                 : 'opacity-70 hover:opacity-100'
-            }`}
+              }`}
           >
             Add-Ons & GMB
           </button>
@@ -233,7 +228,7 @@ export function Pricing() {
       <AnimatePresence mode="wait">
         {/* BILLING SOFTWARE PACKAGES */}
         {activeTab === 'billing' && (
-          <motion.div 
+          <motion.div
             key="billing"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -241,7 +236,7 @@ export function Pricing() {
             className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto"
           >
             {billingPackages.map((pkg, i) => (
-              <motion.div 
+              <motion.div
                 key={pkg.name}
                 {...fadeUp}
                 transition={{ duration: 0.4, delay: i * 0.08 }}
@@ -257,7 +252,7 @@ export function Pricing() {
                       Amount Negotiable
                     </span>
                   </div>
-                  
+
                   <h3 className="text-2xl font-black mb-1">{pkg.name}</h3>
                   <div className="text-3xl font-extrabold text-[#FF7A00] mb-2">
                     {pkg.price} <span className="text-xs font-normal line-through opacity-50">{pkg.origPrice}</span>
@@ -274,8 +269,8 @@ export function Pricing() {
                   </ul>
                 </div>
 
-                <a 
-                  href="#contact" 
+                <a
+                  href="#contact"
                   className="w-full py-3 rounded-2xl bg-[#FF7A00] hover:bg-[#e56d00] text-white font-bold text-center shadow-lg shadow-orange-500/20 transition-transform active:scale-95 block"
                 >
                   Get Billing Software
@@ -287,7 +282,7 @@ export function Pricing() {
 
         {/* WEBSITE PACKAGES */}
         {activeTab === 'websites' && (
-          <motion.div 
+          <motion.div
             key="websites"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -295,7 +290,7 @@ export function Pricing() {
             className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
           >
             {websitePackages.map((pkg, i) => (
-              <motion.div 
+              <motion.div
                 key={pkg.name}
                 {...fadeUp}
                 transition={{ duration: 0.4, delay: i * 0.08 }}
@@ -311,7 +306,7 @@ export function Pricing() {
                       Amount Negotiable
                     </span>
                   </div>
-                  
+
                   <h3 className="text-2xl font-black mb-1">{pkg.name}</h3>
                   <div className="text-3xl font-extrabold text-[#FF7A00] mb-2">
                     {pkg.price} <span className="text-xs font-normal line-through opacity-50">{pkg.origPrice}</span>
@@ -339,8 +334,8 @@ export function Pricing() {
                   </ul>
                 </div>
 
-                <a 
-                  href="#contact" 
+                <a
+                  href="#contact"
                   className="w-full py-3 rounded-2xl bg-[#FF7A00] hover:bg-[#e56d00] text-white font-bold text-center shadow-lg shadow-orange-500/20 transition-transform active:scale-95 block"
                 >
                   Discuss Custom Quote
@@ -352,7 +347,7 @@ export function Pricing() {
 
         {/* DIGITAL MARKETING PACKAGES */}
         {activeTab === 'marketing' && (
-          <motion.div 
+          <motion.div
             key="marketing"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -360,7 +355,7 @@ export function Pricing() {
             className="grid md:grid-cols-2 lg:grid-cols-3 gap-6"
           >
             {digitalMarketingPackages.map((dms, i) => (
-              <motion.div 
+              <motion.div
                 key={dms.name}
                 {...fadeUp}
                 transition={{ duration: 0.4, delay: i * 0.08 }}
@@ -376,7 +371,7 @@ export function Pricing() {
                       Amount Negotiable
                     </span>
                   </div>
-                  
+
                   <h3 className="text-2xl font-black mb-1">{dms.name}</h3>
                   <div className="text-3xl font-extrabold text-[#FF7A00] mb-2">
                     {dms.price} <span className="text-xs font-normal opacity-65">/ month</span>
@@ -399,8 +394,8 @@ export function Pricing() {
                   </ul>
                 </div>
 
-                <a 
-                  href="#contact" 
+                <a
+                  href="#contact"
                   className="w-full py-3 rounded-2xl bg-[#FF7A00] hover:bg-[#e56d00] text-white font-bold text-center shadow-lg shadow-orange-500/20 transition-transform active:scale-95 block"
                 >
                   Discuss Package
@@ -412,7 +407,7 @@ export function Pricing() {
 
         {/* ADD-ONS & GMB SUPPORT */}
         {activeTab === 'addons' && (
-          <motion.div 
+          <motion.div
             key="addons"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -420,7 +415,7 @@ export function Pricing() {
             className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
           >
             {addOnsList.map((addon, i) => (
-              <motion.div 
+              <motion.div
                 key={addon.title}
                 {...fadeUp}
                 transition={{ duration: 0.3, delay: i * 0.05 }}
@@ -449,7 +444,7 @@ export function Pricing() {
       </AnimatePresence>
 
       {/* Enterprise / Registration notice */}
-      <motion.div 
+      <motion.div
         {...fadeUp}
         className="mt-12 glass-strong rounded-[25px] p-6 text-center max-w-2xl mx-auto flex items-center justify-center gap-4 border border-white/10"
       >
@@ -609,7 +604,7 @@ export function Contact() {
 export function Footer() {
   const year = 2026;
   return (
-   <footer className="px-5 sm:px-8 pb-10 pt-6">
+    <footer className="px-5 sm:px-8 pb-10 pt-6">
       <div className="max-w-[72rem] mx-auto glass rounded-[30px] p-10 grid sm:grid-cols-3 gap-8">
         <div>
           <div className="flex items-center gap-2 font-extrabold text-lg mb-3">
@@ -642,7 +637,7 @@ export function Footer() {
           </div>
         </div>
       </div>
-      
+
       <div className="text-center text-sm opacity-60 mt-6 space-y-1">
         <p>© {year} Dhanapal · RI Billing Pro. All rights reserved.</p>
         <p className="text-xs tracking-wide">MSME / Udyam Reg No: UDYAM-TN-27-0144759 (Micro - Services)</p>
